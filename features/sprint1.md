@@ -1,0 +1,8 @@
+| ID          | Title                    | Feature Area  | Precondition              | Steps / Actions                                                     | Expected Result                                    | Priority |
+| :---------- | :----------------------- | :------------ | :------------------------ | :------------------------------------------------------------------ | :------------------------------------------------- | :------- |
+| **TC-SD01** | Login – Valid User       | Login         | Browser open, site loaded | 1. Visit `/`<br>2. Enter valid creds<br>3. Click Login              | Redirected to inventory page                       | High     |
+| **TC-SD02** | Login – Invalid User     | Login         | Browser open              | 1. Enter invalid creds<br>2. Click Login                            | Error message “Username and password do not match” | High     |
+| **TC-SD03** | Filter Products by Price | Inventory     | Logged in                 | 1. Choose “Price (Low→High)” filter                                 | Products reorder correctly                         | Medium   |
+| **TC-SD04** | Add Item to Cart         | Inventory     | Logged in                 | 1. Click Add to Cart on one item                                    | Cart icon count = 1                                | High     |
+| **TC-SD05** | Remove Item from Cart    | Cart          | One item in cart          | 1. Open Cart<br>2. Click Remove                                     | Cart icon count = 0                                | Medium   |
+| **TC-SD06** | Start Checkout           | Cart→Checkout | Item in cart              | 1. Click Checkout<br>2. Enter First Name/Last Name/ZIP and continue | Redirected to checkout-overview page               | High     |
