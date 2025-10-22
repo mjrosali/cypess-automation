@@ -1,15 +1,6 @@
 describe('Products Module', () => {
     beforeEach('Login', () => {
-        // go to url
-        cy.visit('https://www.saucedemo.com/');
-        // username
-        cy.get('#user-name').type('standard_user');
-        // password
-        cy.get('#password').type('secret_sauce');
-        // login button
-        cy.get('#login-button').click();
-
-        cy.contains('Products').should('be.visible');
+        cy.login();
     });
 
     it('TC-SD03 - Filter Products by Price', () => {
